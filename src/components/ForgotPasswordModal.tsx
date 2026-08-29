@@ -4,7 +4,7 @@ import { KeyRound, Mail, Lock, X } from 'lucide-react';
 interface ForgotPasswordModalProps {
   isOpen: boolean;
   onClose: () => void;
-  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info') => void;
+  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info' | 'warning') => void;
 }
 
 export const ForgotPasswordModal: React.FC<ForgotPasswordModalProps> = ({

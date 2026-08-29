@@ -1,3 +1,4 @@
+import React, { useState, useEffect } from 'react';
 import { Shield, GraduationCap, Building2, Lock, UserPlus, Sparkles, QrCode, Users, ShieldCheck } from 'lucide-react';
 import { UserRole, AuthMode, UserProfile, RegisteredAccount } from '../types/auth';
 import { LoginForm } from './LoginForm';
@@ -8,7 +9,7 @@ interface AuthCardProps {
   onLoginSuccess: (user: UserProfile) => void;
   onRegisterSuccess: (user: UserProfile, password: string) => void;
   onForgotPasswordClick: () => void;
-  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info') => void;
+  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info' | 'warning') => void;
   demoPreset?: { identifier: string; role: UserRole } | null;
 }
 
@@ -24,7 +25,7 @@ export const AuthCard: React.FC<AuthCardProps> = ({
   const [role, setRole] = useState<UserRole>('student');
 
   // Sync mode and role when demo preset is selected from Navbar
-  React.useEffect(() => {
+  useEffect(() => {
     if (demoPreset) {
       setMode('login');
       setRole(demoPreset.role);

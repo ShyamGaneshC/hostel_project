@@ -7,7 +7,7 @@ interface LoginFormProps {
   registeredAccounts: RegisteredAccount[];
   onLoginSuccess: (user: UserProfile) => void;
   onForgotPasswordClick: () => void;
-  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info') => void;
+  addToast: (title: string, msg: string, type: 'success' | 'error' | 'info' | 'warning') => void;
   demoUserPreset?: { identifier: string; role: UserRole } | null;
 }
 
