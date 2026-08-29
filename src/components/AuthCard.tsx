@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { User, Shield, GraduationCap, Building2, Lock, UserPlus, Sparkles, CheckCircle2, QrCode, KeyRound, Users, ShieldCheck, Activity } from 'lucide-react';
+import { Shield, GraduationCap, Building2, Lock, UserPlus, Sparkles, QrCode, Users, ShieldCheck } from 'lucide-react';
 import { UserRole, AuthMode, UserProfile, RegisteredAccount } from '../types/auth';
 import { LoginForm } from './LoginForm';
 import { RegisterForm } from './RegisterForm';

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { KeyRound, Mail, Lock, CheckCircle2, ArrowRight, X } from 'lucide-react';
+import { KeyRound, Mail, Lock, X } from 'lucide-react';
 
 interface ForgotPasswordModalProps {
   isOpen: boolean;

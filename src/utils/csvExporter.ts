@@ -1,5 +1,4 @@
 import { ResidentItem } from '../components/DashboardPreview';
-import { RegisteredAccount } from '../types/auth';
 
 /**
  * Utility to convert string data into a CSV blob and trigger browser download
